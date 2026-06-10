@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en" class="html-root">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Snacksy: Freshly brewed coffee, signature iced beverages, warm pastries, and hearty breakfast wraps. Explore our full menu of 24 handcrafted items.">
+  <title>Snacksy | Fresh Coffee, Bakery &amp; Breakfast Menu</title>
+  <link rel="stylesheet" href="style.css" class="stylesheet-link">
+</head>
+<body class="page-body">
+
+  <!-- Header Navigation -->
+  <header class="page-header" id="main-header">
+    <div class="header-container" id="header-container-id">
+      <a href="#home" class="brand-logo" id="brand-logo-link">
+        <div class="brand-logo-badge" id="logo-badge-icon">S</div>
+        <span class="brand-logo-text" id="logo-text-id">Snacksy</span>
+      </a>
+      <nav class="navigation-bar" id="main-navigation">
+        <ul class="nav-menu" id="nav-menu-list">
+          <li class="nav-item" id="nav-item-home"><a href="#home" class="nav-link" id="nav-link-home">Home</a></li>
+          <li class="nav-item" id="nav-item-hot"><a href="#hot-drinks" class="nav-link" id="nav-link-hot">Hot Drinks</a></li>
+          <li class="nav-item" id="nav-item-iced"><a href="#iced-drinks" class="nav-link" id="nav-link-iced">Iced Drinks</a></li>
+          <li class="nav-item" id="nav-item-bakery"><a href="#bakery-sweets" class="nav-link" id="nav-link-bakery">Bakery</a></li>
+          <li class="nav-item" id="nav-item-savory"><a href="#savory-eats" class="nav-link" id="nav-link-savory">Savory</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sticky Sub-Navigation (Category Filter Bar) -->
+  <div class="filter-bar" id="category-filter-bar">
+    <div class="container-inner filter-container" id="filter-container-id">
+      <a href="#hot-drinks" class="filter-btn" id="filter-btn-hot">Hot Drinks</a>
+      <a href="#iced-drinks" class="filter-btn" id="filter-btn-iced">Iced Drinks</a>
+      <a href="#bakery-sweets" class="filter-btn" id="filter-btn-bakery">Bakery &amp; Sweets</a>
+      <a href="#savory-eats" class="filter-btn" id="filter-btn-savory">Savory Eats</a>
+    </div>
+  </div>
+
+  <main class="main-content" id="main-content-layout">
+
+    <!-- Hero Section -->
+    <section class="section-wrapper hero-wrapper" id="home">
+      <div class="container-inner hero-container" id="hero-container-id">
+        <div class="hero-grid" id="hero-grid-layout">
+          
+          <div class="hero-content" id="hero-content-block">
+            <span class="typography-label hero-tag" id="hero-sublabel">Your Daily Dose of Fresh</span>
+            <h1 class="typography-display hero-title" id="hero-main-title">Friendly. Fresh. Flavorful.</h1>
+            <p class="typography-body hero-description" id="hero-body-text">
+              Welcome to Snacksy, where we blend high-grade Arabica coffee beans with delicious freshly baked pastries and hearty savory breakfast bites. Start your day with full flavor.
+            </p>
+            <!-- Tertiary CTA (Exactly one action per screen in the hero viewport) -->
+            <a href="#hot-drinks" class="button-primary" id="hero-cta-btn">Order Now</a>
+          </div>
+
+          <div class="hero-image-box" id="hero-img-box">
+            <img src="images/hero.jpg" alt="Matcha latte cup with beautiful leaf foam art" class="hero-image" id="hero-img-element">
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Hot Drinks Section (6 items) -->
+    <section class="catalog-section" id="hot-drinks">
+      <div class="container-inner" id="hot-drinks-container">
+        
+        <div class="catalog-header" id="hot-drinks-header">
+          <span class="typography-label catalog-tag" id="hot-tag">Freshly Brewed</span>
+          <h2 class="typography-h1 catalog-title" id="hot-title">Hot Coffees &amp; Teas</h2>
+        </div>
+
+        <div class="catalog-grid" id="hot-grid-layout">
+          
+          <!-- Card 1 -->
+          <article class="card-wrapper" id="card-1">
+            <div class="card-image-box" id="card-img-box-1">
+              <img src="images/product1.jpg" alt="Creamy cafe latte in a ceramic mug" class="card-image" id="card-img-1">
+            </div>
+            <div class="card-meta" id="card-meta-1">
+              <span class="typography-label card-tag" id="card-tag-1">Espresso</span>
+              <span class="card-price" id="card-price-1">₹245</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-1">Caffe Latte</h3>
+            <p class="typography-body card-description" id="card-desc-1">
+              Rich espresso balanced with freshly steamed milk and a light layer of foam.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-1">Add to Order</button>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card-wrapper" id="card-2">
+            <div class="card-image-box" id="card-img-box-2">
+              <img src="images/product2.jpg" alt="Frothy cappuccino in a dark green mug" class="card-image" id="card-img-2">
+            </div>
+            <div class="card-meta" id="card-meta-2">
+              <span class="typography-label card-tag" id="card-tag-2">Espresso</span>
+              <span class="card-price" id="card-price-2">₹245</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-2">Cappuccino</h3>
+            <p class="typography-body card-description" id="card-desc-2">
+              Dark, rich espresso lying under a smoothed and stretched thick layer of milk foam.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-2">Add to Order</button>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card-wrapper" id="card-3">
+            <div class="card-image-box" id="card-img-box-3">
+              <img src="images/product3.jpg" alt="Caramel drizzled macchiato coffee cup" class="card-image" id="card-img-3">
+            </div>
+            <div class="card-meta" id="card-meta-3">
+              <span class="typography-label card-tag" id="card-tag-3">Classic</span>
+              <span class="card-price" id="card-price-3">₹295</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-3">Caramel Macchiato</h3>
+            <p class="typography-body card-description" id="card-desc-3">
+              Steamed milk with vanilla syrup, marked with espresso and topped with caramel drizzle.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-3">Add to Order</button>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="card-wrapper" id="card-4">
+            <div class="card-image-box" id="card-img-box-4">
+              <img src="images/product4.jpg" alt="Flat white coffee cup showing clean foam circle" class="card-image" id="card-img-4">
+            </div>
+            <div class="card-meta" id="card-meta-4">
+              <span class="typography-label card-tag" id="card-tag-4">Espresso</span>
+              <span class="card-price" id="card-price-4">₹275</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-4">Flat White</h3>
+            <p class="typography-body card-description" id="card-desc-4">
+              Smooth ristretto shots of espresso combined with steamed whole milk for a velvety finish.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-4">Add to Order</button>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="card-wrapper" id="card-5">
+            <div class="card-image-box" id="card-img-box-5">
+              <img src="images/product5.jpg" alt="Hot black americano coffee cup" class="card-image" id="card-img-5">
+            </div>
+            <div class="card-meta" id="card-meta-5">
+              <span class="typography-label card-tag" id="card-tag-5">Brewed</span>
+              <span class="card-price" id="card-price-5">₹195</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-5">Caffe Americano</h3>
+            <p class="typography-body card-description" id="card-desc-5">
+              Espresso shots topped with hot water, creating a light layer of crema. Simple and strong.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-5">Add to Order</button>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="card-wrapper" id="card-6">
+            <div class="card-image-box" id="card-img-box-6">
+              <img src="images/product6.jpg" alt="Matcha green tea latte in a white cup" class="card-image" id="card-img-6">
+            </div>
+            <div class="card-meta" id="card-meta-6">
+              <span class="typography-label card-tag" id="card-tag-6">Tea Latte</span>
+              <span class="card-price" id="card-price-6">₹285</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-6">Matcha Latte</h3>
+            <p class="typography-body card-description" id="card-desc-6">
+              Pure stone-ground Japanese matcha green tea sweetened and steamed with hot milk.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-6">Add to Order</button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Iced Drinks Section (6 items) -->
+    <section class="catalog-section" id="iced-drinks">
+      <div class="container-inner" id="iced-drinks-container">
+        
+        <div class="catalog-header" id="iced-drinks-header">
+          <span class="typography-label catalog-tag" id="iced-tag">Refreshing Brews</span>
+          <h2 class="typography-h1 catalog-title" id="iced-title">Cold Brews &amp; Iced Blends</h2>
+        </div>
+
+        <div class="catalog-grid" id="iced-grid-layout">
+          
+          <!-- Card 7 -->
+          <article class="card-wrapper" id="card-7">
+            <div class="card-image-box" id="card-img-box-7">
+              <img src="images/product7.jpg" alt="Iced cold brew coffee with cream swirling down" class="card-image" id="card-img-7">
+            </div>
+            <div class="card-meta" id="card-meta-7">
+              <span class="typography-label card-tag" id="card-tag-7">Cold Brew</span>
+              <span class="card-price" id="card-price-7">₹275</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-7">Sweet Cream Cold Brew</h3>
+            <p class="typography-body card-description" id="card-desc-7">
+              Slow-steeped cold brew served over ice and topped with house-made sweet vanilla cream.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-7">Add to Order</button>
+          </article>
+
+          <!-- Card 8 -->
+          <article class="card-wrapper" id="card-8">
+            <div class="card-image-box" id="card-img-box-8">
+              <img src="images/product8.jpg" alt="Iced caramel macchiato cup with layers" class="card-image" id="card-img-8">
+            </div>
+            <div class="card-meta" id="card-meta-8">
+              <span class="typography-label card-tag" id="card-tag-8">Iced Espresso</span>
+              <span class="card-price" id="card-price-8">₹315</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-8">Iced Caramel Macchiato</h3>
+            <p class="typography-body card-description" id="card-desc-8">
+              Espresso combined with vanilla-flavored milk, served over ice and drizzled with caramel.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-8">Add to Order</button>
+          </article>
+
+          <!-- Card 9 -->
+          <article class="card-wrapper" id="card-9">
+            <div class="card-image-box" id="card-img-box-9">
+              <img src="images/product9.jpg" alt="Iced espresso in a cup showing brown sugar and oat milk layers" class="card-image" id="card-img-9">
+            </div>
+            <div class="card-meta" id="card-meta-9">
+              <span class="typography-label card-tag" id="card-tag-9">Oatmilk</span>
+              <span class="card-price" id="card-price-9">₹345</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-9">Brown Sugar Oat Espresso</h3>
+            <p class="typography-body card-description" id="card-desc-9">
+              Blonde espresso shaken with brown sugar and cinnamon, topped with creamy oat milk.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-9">Add to Order</button>
+          </article>
+
+          <!-- Card 10 -->
+          <article class="card-wrapper" id="card-10">
+            <div class="card-image-box" id="card-img-box-10">
+              <img src="images/product10.jpg" alt="Java chip blended frappuccino topped with whipped cream" class="card-image" id="card-img-10">
+            </div>
+            <div class="card-meta" id="card-meta-10">
+              <span class="typography-label card-tag" id="card-tag-10">Frappuccino</span>
+              <span class="card-price" id="card-price-10">₹325</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-10">Java Chip Frappuccino</h3>
+            <p class="typography-body card-description" id="card-desc-10">
+              Chocolate chips blended with milk, ice, and espresso, finished with whipped cream.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-10">Add to Order</button>
+          </article>
+
+          <!-- Card 11 -->
+          <article class="card-wrapper" id="card-11">
+            <div class="card-image-box" id="card-img-box-11">
+              <img src="images/product11.jpg" alt="Strawberry creme blended frappuccino drink" class="card-image" id="card-img-11">
+            </div>
+            <div class="card-meta" id="card-meta-11">
+              <span class="typography-label card-tag" id="card-tag-11">Frappuccino</span>
+              <span class="card-price" id="card-price-11">₹325</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-11">Strawberry Crème Blend</h3>
+            <p class="typography-body card-description" id="card-desc-11">
+              Sweet strawberry puree blended with milk and ice, layered with fresh whipped cream.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-11">Add to Order</button>
+          </article>
+
+          <!-- Card 12 -->
+          <article class="card-wrapper" id="card-12">
+            <div class="card-image-box" id="card-img-box-12">
+              <img src="images/product12.jpg" alt="Iced peach green tea lemonade jar" class="card-image" id="card-img-12">
+            </div>
+            <div class="card-meta" id="card-meta-12">
+              <span class="typography-label card-tag" id="card-tag-12">Tea</span>
+              <span class="card-price" id="card-price-12">₹235</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-12">Iced Peach Green Tea</h3>
+            <p class="typography-body card-description" id="card-desc-12">
+              Green tea shaken with sweet peach juice, fresh lemonade, and ice. Bright and refreshing.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-12">Add to Order</button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Bakery & Sweets Section (6 items) -->
+    <section class="catalog-section" id="bakery-sweets">
+      <div class="container-inner" id="bakery-container">
+        
+        <div class="catalog-header" id="bakery-header">
+          <span class="typography-label catalog-tag" id="bakery-tag">Oven Fresh</span>
+          <h2 class="typography-h1 catalog-title" id="bakery-title">Bakery &amp; Sweets</h2>
+        </div>
+
+        <div class="catalog-grid" id="bakery-grid-layout">
+          
+          <!-- Card 13 -->
+          <article class="card-wrapper" id="card-13">
+            <div class="card-image-box" id="card-img-box-13">
+              <img src="images/product13.jpg" alt="Flaky golden brown butter croissant" class="card-image" id="card-img-13">
+            </div>
+            <div class="card-meta" id="card-meta-13">
+              <span class="typography-label card-tag" id="card-tag-13">Bakery</span>
+              <span class="card-price" id="card-price-13">₹185</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-13">Butter Croissant</h3>
+            <p class="typography-body card-description" id="card-desc-13">
+              Classic golden croissant made with rich layers of French butter for a flaky, airy texture.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-13">Add to Order</button>
+          </article>
+
+          <!-- Card 14 -->
+          <article class="card-wrapper" id="card-14">
+            <div class="card-image-box" id="card-img-box-14">
+              <img src="images/product14.jpg" alt="Thick chocolate chip cookie showing melted chips" class="card-image" id="card-img-14">
+            </div>
+            <div class="card-meta" id="card-meta-14">
+              <span class="typography-label card-tag" id="card-tag-14">Sweets</span>
+              <span class="card-price" id="card-price-14">₹145</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-14">Chocolate Chip Cookie</h3>
+            <p class="typography-body card-description" id="card-desc-14">
+              Warm, chewy cookie loaded with premium semi-sweet chocolate chunks and a touch of sea salt.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-14">Add to Order</button>
+          </article>
+
+          <!-- Card 15 -->
+          <article class="card-wrapper" id="card-15">
+            <div class="card-image-box" id="card-img-box-15">
+              <img src="images/product15.jpg" alt="Blueberry muffin showing sugary crumble top" class="card-image" id="card-img-15">
+            </div>
+            <div class="card-meta" id="card-meta-15">
+              <span class="typography-label card-tag" id="card-tag-15">Muffin</span>
+              <span class="card-price" id="card-price-15">₹195</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-15">Blueberry Muffin</h3>
+            <p class="typography-body card-description" id="card-desc-15">
+              Moist muffin bursting with fresh wild blueberries and finished with a crunchy streusel topping.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-15">Add to Order</button>
+          </article>
+
+          <!-- Card 16 -->
+          <article class="card-wrapper" id="card-16">
+            <div class="card-image-box" id="card-img-box-16">
+              <img src="images/product16.jpg" alt="Cinnamon roll glazed with white cream icing" class="card-image" id="card-img-16">
+            </div>
+            <div class="card-meta" id="card-meta-16">
+              <span class="typography-label card-tag" id="card-tag-16">Bakery</span>
+              <span class="card-price" id="card-price-16">₹225</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-16">Cinnamon Roll</h3>
+            <p class="typography-body card-description" id="card-desc-16">
+              Soft, rolled yeast dough packed with brown sugar cinnamon filling, smothered in cream cheese glaze.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-16">Add to Order</button>
+          </article>
+
+          <!-- Card 17 -->
+          <article class="card-wrapper" id="card-17">
+            <div class="card-image-box" id="card-img-box-17">
+              <img src="images/product17.jpg" alt="Flaky chocolate croissant showing dark chocolate lines" class="card-image" id="card-img-17">
+            </div>
+            <div class="card-meta" id="card-meta-17">
+              <span class="typography-label card-tag" id="card-tag-17">Bakery</span>
+              <span class="card-price" id="card-price-17">₹205</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-17">Chocolate Croissant</h3>
+            <p class="typography-body card-description" id="card-desc-17">
+              Golden-layered pastry containing two chocolate batons, served warm so the center melts.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-17">Add to Order</button>
+          </article>
+
+          <!-- Card 18 -->
+          <article class="card-wrapper" id="card-18">
+            <div class="card-image-box" id="card-img-box-18">
+              <img src="images/product18.jpg" alt="Slice of rich red velvet loaf cake" class="card-image" id="card-img-18">
+            </div>
+            <div class="card-meta" id="card-meta-18">
+              <span class="typography-label card-tag" id="card-tag-18">Loaf Cake</span>
+              <span class="card-price" id="card-price-18">₹195</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-18">Red Velvet Loaf</h3>
+            <p class="typography-body card-description" id="card-desc-18">
+              Moist, chocolatey red velvet sponge cake topped with a rich, sweet cream cheese frosting swirl.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-18">Add to Order</button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Savory & Breakfast Section (6 items) -->
+    <section class="catalog-section" id="savory-eats">
+      <div class="container-inner" id="savory-container">
+        
+        <div class="catalog-header" id="savory-header">
+          <span class="typography-label catalog-tag" id="savory-tag">Warm &amp; Hearty</span>
+          <h2 class="typography-h1 catalog-title" id="savory-title">Savory &amp; Breakfast</h2>
+        </div>
+
+        <div class="catalog-grid" id="savory-grid-layout">
+          
+          <!-- Card 19 -->
+          <article class="card-wrapper" id="card-19">
+            <div class="card-image-box" id="card-img-box-19">
+              <img src="images/product19.jpg" alt="Egg bites with bacon in a container" class="card-image" id="card-img-19">
+            </div>
+            <div class="card-meta" id="card-meta-19">
+              <span class="typography-label card-tag" id="card-tag-19">Egg Bites</span>
+              <span class="card-price" id="card-price-19">₹275</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-19">Bacon &amp; Gruyère Bites</h3>
+            <p class="typography-body card-description" id="card-desc-19">
+              Velvety cage-free eggs cooked sous-vide with smoky applewood bacon and aged Gruyère.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-19">Add to Order</button>
+          </article>
+
+          <!-- Card 20 -->
+          <article class="card-wrapper" id="card-20">
+            <div class="card-image-box" id="card-img-box-20">
+              <img src="images/product20.jpg" alt="Spinach and feta toasted wrap" class="card-image" id="card-img-20">
+            </div>
+            <div class="card-meta" id="card-meta-20">
+              <span class="typography-label card-tag" id="card-tag-20">Wrap</span>
+              <span class="card-price" id="card-price-20">₹245</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-20">Spinach &amp; Feta Wrap</h3>
+            <p class="typography-body card-description" id="card-desc-20">
+              Egg whites, spinach, feta cheese, and tomatoes wrapped in a toasted whole-wheat tortilla.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-20">Add to Order</button>
+          </article>
+
+          <!-- Card 21 -->
+          <article class="card-wrapper" id="card-21">
+            <div class="card-image-box" id="card-img-box-21">
+              <img src="images/product21.jpg" alt="Tomato and mozzarella panini showing melted cheese" class="card-image" id="card-img-21">
+            </div>
+            <div class="card-meta" id="card-meta-21">
+              <span class="typography-label card-tag" id="card-tag-21">Panini</span>
+              <span class="card-price" id="card-price-21">₹385</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-21">Tomato Mozzarella Panini</h3>
+            <p class="typography-body card-description" id="card-desc-21">
+              Roasted tomatoes, mozzarella, spinach, and basil pesto layered on a toasted focaccia roll.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-21">Add to Order</button>
+          </article>
+
+          <!-- Card 22 -->
+          <article class="card-wrapper" id="card-22">
+            <div class="card-image-box" id="card-img-box-22">
+              <img src="images/product22.jpg" alt="Turkey bacon and egg white breakfast sandwich" class="card-image" id="card-img-22">
+            </div>
+            <div class="card-meta" id="card-meta-22">
+              <span class="typography-label card-tag" id="card-tag-22">Sandwich</span>
+              <span class="card-price" id="card-price-22">₹265</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-22">Turkey Bacon Sandwich</h3>
+            <p class="typography-body card-description" id="card-desc-22">
+              Low-fat turkey bacon, cage-free egg whites, and white cheddar served on a toasted english muffin.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-22">Add to Order</button>
+          </article>
+
+          <!-- Card 23 -->
+          <article class="card-wrapper" id="card-23">
+            <div class="card-image-box" id="card-img-box-23">
+              <img src="images/product23.jpg" alt="Avocado toast topped with seeds and herbs" class="card-image" id="card-img-23">
+            </div>
+            <div class="card-meta" id="card-meta-23">
+              <span class="typography-label card-tag" id="card-tag-23">Breakfast</span>
+              <span class="card-price" id="card-price-23">₹295</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-23">Spiced Avocado Toast</h3>
+            <p class="typography-body card-description" id="card-desc-23">
+              Creamy avocado spread on toasted sourdough, topped with pumpkin seeds, herbs, and red pepper flakes.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-23">Add to Order</button>
+          </article>
+
+          <!-- Card 24 -->
+          <article class="card-wrapper" id="card-24">
+            <div class="card-image-box" id="card-img-box-24">
+              <img src="images/product24.jpg" alt="Ham and cheese croissant warm out of the oven" class="card-image" id="card-img-24">
+            </div>
+            <div class="card-meta" id="card-meta-24">
+              <span class="typography-label card-tag" id="card-tag-24">Bakery</span>
+              <span class="card-price" id="card-price-24">₹275</span>
+            </div>
+            <h3 class="typography-h3 card-title" id="card-title-24">Ham &amp; Swiss Croissant</h3>
+            <p class="typography-body card-description" id="card-desc-24">
+              Flaky butter croissant baked with hickory-smoked ham and melted Swiss cheese.
+            </p>
+            <button class="button-secondary card-action" id="card-btn-24">Add to Order</button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Navigation -->
+  <footer class="page-footer" id="main-footer">
+    <div class="container-inner" id="footer-container-id">
+      
+      <div class="footer-grid" id="footer-grid-layout">
+        
+        <div class="footer-brand" id="footer-brand-block">
+          <span class="footer-brand-title" id="footer-brand-name">Snacksy</span>
+          <p class="typography-body footer-description" id="footer-brand-desc">
+            Freshly roasted coffee beans, custom iced brews, hot breakfasts, and handcrafted pastries served daily with a smile.
+          </p>
+        </div>
+
+        <div class="footer-nav-block" id="footer-links-block">
+          <span class="typography-label footer-label" id="footer-links-label">Quick Links</span>
+          <ul class="footer-list" id="footer-links-list">
+            <li class="footer-list-item" id="footer-li-home"><a href="#home" class="footer-link" id="footer-link-home">Home</a></li>
+            <li class="footer-list-item" id="footer-li-hot"><a href="#hot-drinks" class="footer-link" id="footer-link-hot">Hot Drinks</a></li>
+            <li class="footer-list-item" id="footer-li-iced"><a href="#iced-drinks" class="footer-link" id="footer-link-iced">Iced Drinks</a></li>
+            <li class="footer-list-item" id="footer-li-bakery"><a href="#bakery-sweets" class="footer-link" id="footer-link-bakery">Bakery &amp; Sweets</a></li>
+            <li class="footer-list-item" id="footer-li-savory"><a href="#savory-eats" class="footer-link" id="footer-link-savory">Savory Eats</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-subscribe" id="footer-subscribe-block">
+          <span class="typography-label footer-label" id="footer-subscribe-label">Snacksy Newsletter</span>
+          <p class="typography-body footer-description" id="footer-subscribe-desc">
+            Subscribe to get weekly coffee vouchers, fresh bake alerts, and secret menu recipes.
+          </p>
+          <form class="footer-form" id="newsletter-form" action="#" onsubmit="event.preventDefault(); alert('Subscribed to Snacksy newsletter!');">
+            <label for="newsletter-email" class="typography-label" style="display:none;" id="newsletter-email-label">Email Address</label>
+            <input type="email" placeholder="YOUR EMAIL ADDRESS" class="footer-input" id="newsletter-email" required>
+            <!-- Tertiary CTA (Exactly one action per screen in the footer newsletter viewport) -->
+            <button type="submit" class="button-primary" id="newsletter-submit-btn">Subscribe</button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom" id="footer-bottom-block">
+        <span class="footer-copy" id="footer-copyright">&copy; 2026 Snacksy. All rights reserved. Built with love and coffee.</span>
+        <ul class="footer-socials" id="footer-social-list">
+          <li class="footer-social-item" id="footer-social-li-ig"><a href="#instagram" class="footer-social-link" id="footer-social-link-ig">Instagram</a></li>
+          <li class="footer-social-item" id="footer-social-li-tw"><a href="#twitter" class="footer-social-link" id="footer-social-link-tw">Twitter</a></li>
+          <li class="footer-social-item" id="footer-social-li-fb"><a href="#facebook" class="footer-social-link" id="footer-social-link-fb">Facebook</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <script class="script-tag">
+    // Simple filter highlights on scroll (Active Category Indicator)
+    window.addEventListener('scroll', () => {
+      const sections = document.querySelectorAll('.catalog-section');
+      const navButtons = document.querySelectorAll('.filter-btn');
+      
+      let currentSectionId = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        if (window.scrollY >= sectionTop - 180 && window.scrollY < sectionTop + sectionHeight - 180) {
+          currentSectionId = section.getAttribute('id');
+        }
+      });
+
+      navButtons.forEach(btn => {
+        btn.classList.remove('active');
+        if (btn.getAttribute('href') === `#${currentSectionId}`) {
+          btn.classList.add('active');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
